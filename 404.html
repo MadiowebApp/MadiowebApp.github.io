@@ -12,6 +12,12 @@
       var match = window.location.pathname.match(/^\/pedido\/(\d+)\/(\d+)\/?$/);
       if (match) {
         window.location.replace('/#/pedido/' + match[1] + '/' + match[2]);
+        return;
+      }
+      // Team invitation link of the e-mail (hallazgo 226): /invitacion/<token>.
+      var invitation = window.location.pathname.match(/^\/invitacion\/([A-Za-z0-9_-]{20,})\/?$/);
+      if (invitation) {
+        window.location.replace('/#/invitacion/' + invitation[1]);
       }
     })();
   </script>
