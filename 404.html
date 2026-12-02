@@ -18,12 +18,6 @@
       var invitation = window.location.pathname.match(/^\/invitacion\/([A-Za-z0-9_-]{20,})\/?$/);
       if (invitation) {
         window.location.replace('/#/invitacion/' + invitation[1]);
-        return;
-      }
-      // Supplier quote link of the e-mail / WhatsApp: /cotizar/<token>. It opens without a session.
-      var quote = window.location.pathname.match(/^\/cotizar\/([A-Za-z0-9_-]{20,64})\/?$/);
-      if (quote) {
-        window.location.replace('/#/cotizar/' + quote[1]);
       }
     })();
   </script>
