@@ -231605,7 +231605,7 @@ if(m==null||p.c==null){s=1
 break}p.Mx(m)
 l=p.c
 l.toString
-A.cN(l,"Fecha apartada. Queda por confirmar.",!1)
+A.cN(l,m.a.as==="CONFIRMED"?"Fecha apartada y confirmada.":"Fecha apartada. Queda por confirmar.",!1)
 case 1:return A.h(q,r)}})
 return A.i($async$a0F,r)},
 Zf(a){return this.bi8(a)},
