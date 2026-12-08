@@ -14,6 +14,12 @@
         window.location.replace('/#/pedido/' + match[1] + '/' + match[2]);
         return;
       }
+      // Purchase order shared with the team to be approved: /compra/<store>/<order>.
+      var purchase = window.location.pathname.match(/^\/compra\/(\d+)\/(\d+)\/?$/);
+      if (purchase) {
+        window.location.replace('/#/compra/' + purchase[1] + '/' + purchase[2]);
+        return;
+      }
       // Team invitation link of the e-mail (hallazgo 226): /invitacion/<token>.
       var invitation = window.location.pathname.match(/^\/invitacion\/([A-Za-z0-9_-]{20,})\/?$/);
       if (invitation) {
